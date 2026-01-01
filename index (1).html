@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🌸 Blooming Gardens Flower Shop</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="admin.html">Admin</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Welcome to Our Flower Paradise</h2>
+            <p>Fresh, beautiful flowers delivered to your doorstep</p>
+        </section>
+
+        <section class="filters">
+            <input type="text" id="searchInput" placeholder="Search flowers...">
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="roses">Roses</option>
+                <option value="tulips">Tulips</option>
+                <option value="lilies">Lilies</option>
+                <option value="orchids">Orchids</option>
+                <option value="sunflowers">Sunflowers</option>
+                <option value="mixed">Mixed Bouquets</option>
+            </select>
+        </section>
+
+        <section id="flowerGrid" class="flower-grid">
+            <!-- Flowers will be dynamically loaded here -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Blooming Gardens. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

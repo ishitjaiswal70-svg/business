@@ -1,0 +1,25 @@
+{
+  "name": "flower-shop-admin",
+  "version": "1.0.0",
+  "description": "A beautiful flower shop website with complete admin console for managing inventory",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "flower-shop",
+    "admin-panel",
+    "inventory-management",
+    "e-commerce",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/flower-shop-admin.git"
+  }
+}
